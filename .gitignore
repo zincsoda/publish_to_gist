@@ -1,0 +1,12 @@
+# Config file with sensitive data
+config.json
+
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
